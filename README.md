@@ -52,3 +52,5 @@ The [Dev Quality Gates](https://github.com/mokevnin/dev-quality-gates) checks ru
 ## License
 
 Text and diagrams — [CC BY-SA 4.0](LICENSE); code samples — CC0.
+
+[GITNOTES-E2E sample PDF](e2e/sample.pdf)
