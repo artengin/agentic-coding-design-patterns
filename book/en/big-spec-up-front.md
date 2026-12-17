@@ -7,6 +7,8 @@ source_rev: 2120ac2dd7e347455215b88163b0a90c9c49e739
 
 # Big Spec Up Front
 
+GITNOTES-E2E-EDIT-1: this line was added by the end-to-end test of the gitnotes plugin.
+
 ## Also known as
 
 Big Design Up Front, spec waterfall, exhaustive specification.
